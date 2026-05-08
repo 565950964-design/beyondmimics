@@ -1,0 +1,10 @@
+LICENSE
+README.md
+pyproject.toml
+setup.cfg
+src/kaipule_assets/__init__.py
+src/kaipule_assets/motions.py
+src/kaipule_assets.egg-info/PKG-INFO
+src/kaipule_assets.egg-info/SOURCES.txt
+src/kaipule_assets.egg-info/dependency_links.txt
+src/kaipule_assets.egg-info/top_level.txt
